@@ -5,14 +5,14 @@
       "status": "synced",
       "source": "steam-api",
       "account": "76561198256716552",
-      "collectedAt": "2026-11-29T03:05:12.771Z",
+      "collectedAt": "2026-11-29T13:29:01.520Z",
       "games": []
     },
     "psn": {
       "status": "synced",
       "source": "psn-api",
       "account": "theVoiden",
-      "collectedAt": "2026-11-29T03:05:12.771Z",
+      "collectedAt": "2026-11-29T13:29:01.520Z",
       "games": [
         {
           "id": "PPSA01547_00",
@@ -289,9 +289,9 @@
       ],
       "trophies": {
         "platinum": 9,
-        "gold": 25,
+        "gold": 26,
         "silver": 87,
-        "bronze": 536
+        "bronze": 544
       },
       "observedSince": {
         "PPSA27836_00": "2026-10-11T08:49:03.614Z",
@@ -24339,6 +24339,149 @@
             }
           ],
           "unknownGames": []
+        },
+        {
+          "from": "2026-11-29T03:05:12.771Z",
+          "to": "2026-11-29T13:29:01.520Z",
+          "games": [
+            {
+              "id": "PPSA01547_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA27836_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA08340_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA26344_00",
+              "minutes": 0
+            },
+            {
+              "id": "CUSA03023_00",
+              "minutes": 0
+            },
+            {
+              "id": "CUSA13910_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA30556_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA34974_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA29602_00",
+              "minutes": 0
+            },
+            {
+              "id": "CUSA01363_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA25968_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA09894_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA20180_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA01616_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA24190_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA23226_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA23643_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA20599_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA13198_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA18489_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA19248_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA04558_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA02463_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA06274_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA13414_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA10666_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA15890_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA13804_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA01340_00",
+              "minutes": 0
+            },
+            {
+              "id": "CUSA31285_00",
+              "minutes": 0
+            },
+            {
+              "id": "CUSA10209_00",
+              "minutes": 0
+            },
+            {
+              "id": "PPSA05702_00",
+              "minutes": 0
+            },
+            {
+              "id": "CUSA31066_00",
+              "minutes": 0
+            },
+            {
+              "id": "CUSA27055_00",
+              "minutes": 0
+            }
+          ],
+          "unknownGames": []
         }
       ]
     },
@@ -27157,6 +27300,14 @@
       "platform": "psn",
       "from": "2026-11-28T21:46:52.337Z",
       "to": "2026-11-29T03:05:12.771Z",
+      "minutes": 0,
+      "comparedGames": 34,
+      "newOrResetGames": 0
+    },
+    {
+      "platform": "psn",
+      "from": "2026-11-29T03:05:12.771Z",
+      "to": "2026-11-29T13:29:01.520Z",
       "minutes": 0,
       "comparedGames": 34,
       "newOrResetGames": 0
