@@ -10,6 +10,7 @@
     "test": "node --test",
     "sync": "game-activity-card sync",
     "render": "game-activity-card render",
+    "postrender": "node scripts/loft.mjs",
     "import:steam": "game-activity-card import-steam --steam-root",
     "connect:nintendo": "game-activity-card connect-nintendo --repo Llugaes/Llugaes",
     "link:card": "game-activity-card link-readme --repo Llugaes/Llugaes"

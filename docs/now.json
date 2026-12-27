@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "asOf": "2026-12-27T06:37:48.821Z",
+  "day": "2026-12-27",
+  "totalMinutes": 2052,
+  "platforms": [
+    {
+      "id": "steam",
+      "partial": false,
+      "stale": false,
+      "updated": "2026-12-27T05:54:45.420Z"
+    },
+    {
+      "id": "psn",
+      "partial": true,
+      "stale": false,
+      "updated": "2026-12-27T05:54:45.420Z"
+    },
+    {
+      "id": "switch",
+      "partial": true,
+      "stale": false,
+      "updated": "2026-12-27T06:37:48.821Z"
+    }
+  ],
+  "recent": [
+    {
+      "id": "2916700",
+      "platform": "steam",
+      "name": "进击的巨人3",
+      "minutes": 1116,
+      "total": 2178,
+      "partial": false,
+      "stale": false,
+      "cover": "steam-2916700.jpg"
+    },
+    {
+      "id": "3681010",
+      "platform": "steam",
+      "name": "仁王3",
+      "minutes": 796,
+      "total": 6533,
+      "partial": false,
+      "stale": false,
+      "cover": "steam-3681010.jpg"
+    },
+    {
+      "id": "0100ff500e34a000",
+      "platform": "switch",
+      "name": "异度神剑：终极版（Switch 2 版）",
+      "minutes": 140,
+      "total": 3784,
+      "partial": true,
+      "stale": false,
+      "cover": "switch-0100ff500e34a000.jpg"
+    }
+  ]
+}

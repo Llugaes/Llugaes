@@ -13,12 +13,14 @@ on:
   push:
     branches: [main]
     paths:
+      - 'scripts/loft.mjs'
       - 'test/**'
       - 'package*.json'
       - 'activity.config.json'
       - '.github/workflows/player-log.yml'
   pull_request:
     paths:
+      - 'scripts/loft.mjs'
       - 'test/**'
       - 'package*.json'
       - 'activity.config.json'
@@ -71,11 +73,15 @@ jobs:
           PSN_NPSSO: ${{ secrets.PSN_NPSSO }}
           NINTENDO_SESSION_TOKEN: ${{ secrets.NINTENDO_SESSION_TOKEN }}
           SYNC_PLATFORMS: ${{ github.event_name == 'schedule' && (github.event.schedule == '17 */2 * * *' && 'steam,psn' || 'switch') || (inputs.platforms == 'all' && 'steam,psn,switch' || inputs.platforms) }}
+      - name: 复用同一统计窗口生成主页卡片与小屋动态
+        if: steps.collect.outputs['data-path'] != ''
+        run: node scripts/loft.mjs
       - name: 提交已核实数据
+        if: success() && steps.collect.outputs['data-path'] != ''
         run: |
           git config user.name 'Llugaes'
           git config user.email '249094896@qq.com'
-          git add data/activity.json assets/player-log.svg assets/player-log-mobile.svg assets/player-log.webp assets/player-log-mobile.webp assets/covers docs/ACTIVITY.md
+          git add data/activity.json assets/player-log.svg assets/player-log-mobile.svg assets/player-log.webp assets/player-log-mobile.webp assets/covers docs/ACTIVITY.md docs/now.json
           if [ -f state/psn-session.enc.json ]; then git add state/psn-session.enc.json; fi
           if ! git diff --cached --quiet; then
             git commit -m 'chore: 同步游戏记录'
@@ -86,5 +92,5 @@ jobs:
             git push origin HEAD:main
           fi
       - name: 报告平台连接故障
-        if: steps.collect.outcome == 'failure'
+        if: ${{ !cancelled() && steps.collect.outcome == 'failure' }}
         run: exit 1
