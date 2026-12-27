@@ -1,15 +1,25 @@
-<p align="center">
-  <img src="./assets/danbai-banner-smooth.webp" alt="Llugaes 与蛋白 — CODING 划掉，换成 VIBING。GAMING, REPEATING." width="100%" />
-</p>
-
-代码不一定自己写，游戏一定得自己打！<br>
-~~游戏时长能不能也算工龄...~~
-
-<a href="./docs/ACTIVITY.md">
+<a href="https://llugaes.github.io/">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Llugaes/Llugaes/23ba3a3a32383e76d758935e94685f662c32d015/assets/player-log-mobile.webp" />
-    <img src="https://raw.githubusercontent.com/Llugaes/Llugaes/23ba3a3a32383e76d758935e94685f662c32d015/assets/player-log.webp" alt="CONTINUE：Steam、PlayStation、Switch 近14天常玩游戏，跨平台按已记录时长排行" width="100%" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Llugaes/Llugaes/780bbb2d750ccc0fb8fe2acae88561f3553a37f4/assets/loft-mobile.webp" />
+    <img src="https://raw.githubusercontent.com/Llugaes/Llugaes/780bbb2d750ccc0fb8fe2acae88561f3553a37f4/assets/loft.webp" alt="Llugaes 和蛋白的游戏快乐屋。代码不一定自己写，游戏一定得自己打！进屋逛逛" width="100%" />
   </picture>
 </a>
 
-[游戏游记](https://llugaes.github.io/game-journal/)　/　[空轨双语 Mod](https://github.com/Llugaes/bilingual-sora-2nd)　/　[其他项目](https://github.com/Llugaes?tab=repositories)
+<p align="center">
+  <a href="https://llugaes.github.io/">快乐屋</a> ·
+  <a href="https://llugaes.github.io/game-journal/">游戏柜</a> ·
+  <a href="https://llugaes.github.io/game-journal/#journey">游历</a> ·
+  <a href="https://llugaes.github.io/game-journal/#album">相册</a> ·
+  <a href="https://steamcommunity.com/profiles/76561198256716552/">Steam</a>
+</p>
+
+<a href="./docs/ACTIVITY.md">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Llugaes/Llugaes/780bbb2d750ccc0fb8fe2acae88561f3553a37f4/assets/player-log-mobile.webp" />
+    <img src="https://raw.githubusercontent.com/Llugaes/Llugaes/780bbb2d750ccc0fb8fe2acae88561f3553a37f4/assets/player-log.webp" alt="最近在玩 · Steam、PlayStation、Switch 近 14 天已记录时长，点开查看完整记录" width="100%" />
+  </picture>
+</a>
+
+~~游戏时长能不能也算工龄...~~
+
+[最近写的](https://llugaes.github.io/#written) · [蛋白单机日历](https://llugaes.github.io/#calendar) · [空轨双语 MOD](https://github.com/Llugaes/bilingual-sora-2nd) · [其他项目](https://github.com/Llugaes?tab=repositories)
