@@ -20,6 +20,13 @@
   </picture>
 </a>
 
-~~游戏时长能不能也算工龄...~~
+<p align="center">
+  <s>游戏时长能不能也算工龄...</s>
+</p>
 
-[最近写的](https://llugaes.github.io/#written) · [蛋白单机日历](https://llugaes.github.io/#calendar) · [空轨双语 MOD](https://github.com/Llugaes/bilingual-sora-2nd) · [其他项目](https://github.com/Llugaes?tab=repositories)
+<p align="center">
+  <a href="https://llugaes.github.io/#written">最近写的</a> ·
+  <a href="https://llugaes.github.io/#calendar">蛋白单机日历</a><br>
+  <a href="https://github.com/Llugaes/bilingual-sora-2nd">空轨双语 MOD</a> ·
+  <a href="https://github.com/Llugaes?tab=repositories">其他项目</a>
+</p>
