@@ -15,8 +15,8 @@
 
 <a href="./docs/ACTIVITY.md">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Llugaes/Llugaes/c815b565a0916178b164f1c53f53a079e92aa5e6/assets/player-log-mobile.webp" />
-    <img src="https://raw.githubusercontent.com/Llugaes/Llugaes/c815b565a0916178b164f1c53f53a079e92aa5e6/assets/player-log.webp" alt="最近在玩 · Steam、PlayStation、Switch 近 14 天已记录时长，点开查看完整记录" width="100%" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Llugaes/Llugaes/4c85fb463958e005b71d518e080628e15ac1be36/assets/player-log-mobile.webp" />
+    <img src="https://raw.githubusercontent.com/Llugaes/Llugaes/4c85fb463958e005b71d518e080628e15ac1be36/assets/player-log.webp" alt="最近在玩 · Steam、PlayStation、Switch 近 14 天已记录时长，点开查看完整记录" width="100%" />
   </picture>
 </a>
 
