@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-12-28T23:02:00.613Z",
+  "asOf": "2026-12-29T03:01:57.435Z",
   "day": "2026-12-29",
   "totalMinutes": 1807,
   "platforms": [
@@ -8,13 +8,13 @@
       "id": "steam",
       "partial": false,
       "stale": false,
-      "updated": "2026-12-28T19:10:31.623Z"
+      "updated": "2026-12-29T03:01:57.435Z"
     },
     {
       "id": "psn",
       "partial": true,
       "stale": false,
-      "updated": "2026-12-28T19:10:31.623Z"
+      "updated": "2026-12-29T03:01:57.435Z"
     },
     {
       "id": "switch",
