@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "asOf": "2026-12-30T11:57:57.463Z",
-  "day": "2026-12-30",
-  "totalMinutes": 1792,
+  "asOf": "2026-12-30T19:39:20.206Z",
+  "day": "2026-12-31",
+  "totalMinutes": 1767,
   "platforms": [
     {
       "id": "steam",
       "partial": false,
       "stale": false,
-      "updated": "2026-12-30T11:57:57.463Z"
+      "updated": "2026-12-30T19:39:20.206Z"
     },
     {
       "id": "psn",
       "partial": true,
       "stale": false,
-      "updated": "2026-12-30T11:57:57.463Z"
+      "updated": "2026-12-30T19:39:20.206Z"
     },
     {
       "id": "switch",
@@ -43,16 +43,6 @@
       "partial": false,
       "stale": false,
       "cover": "steam-3681010.jpg"
-    },
-    {
-      "id": "0100ff500e34a000",
-      "platform": "switch",
-      "name": "异度神剑：终极版（Switch 2 版）",
-      "minutes": 25,
-      "total": 3784,
-      "partial": true,
-      "stale": false,
-      "cover": "switch-0100ff500e34a000.jpg"
     }
   ]
 }
