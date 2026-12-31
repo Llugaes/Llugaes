@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "asOf": "2026-12-31T01:07:01.598Z",
+  "asOf": "2026-12-31T07:26:48.874Z",
   "day": "2026-12-31",
   "totalMinutes": 1767,
   "platforms": [
@@ -20,7 +20,7 @@
       "id": "switch",
       "partial": true,
       "stale": false,
-      "updated": "2026-12-30T19:56:26.000Z"
+      "updated": "2026-12-31T07:26:48.874Z"
     }
   ],
   "recent": [
