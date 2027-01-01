@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "asOf": "2027-01-01T20:32:24.822Z",
+  "asOf": "2027-01-01T23:47:58.226Z",
   "day": "2027-01-02",
-  "totalMinutes": 2478,
+  "totalMinutes": 2629,
   "platforms": [
     {
       "id": "steam",
       "partial": false,
       "stale": false,
-      "updated": "2027-01-01T16:46:44.332Z"
+      "updated": "2027-01-01T23:47:58.226Z"
     },
     {
       "id": "psn",
       "partial": false,
       "stale": false,
-      "updated": "2027-01-01T16:46:44.332Z"
+      "updated": "2027-01-01T23:47:58.226Z"
     },
     {
       "id": "switch",
@@ -28,8 +28,8 @@
       "id": "2916700",
       "platform": "steam",
       "name": "进击的巨人3",
-      "minutes": 1682,
-      "total": 3233,
+      "minutes": 1864,
+      "total": 3415,
       "partial": false,
       "stale": false,
       "cover": "steam-2916700.jpg"
@@ -38,7 +38,7 @@
       "id": "3681010",
       "platform": "steam",
       "name": "仁王3",
-      "minutes": 796,
+      "minutes": 765,
       "total": 6533,
       "partial": false,
       "stale": false,
